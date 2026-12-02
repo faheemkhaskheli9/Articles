@@ -4,6 +4,8 @@ Implementation-first AI engineering articles in **Markdown**, accompanied by com
 
 ## Articles
 
+- [How Much Accuracy Can a Video Classifier Get From the Room Alone?](articles/video-split-leakage/article.md) — [Runnable experiment](examples/video-split-leakage/README.md) · [Medium import page](https://faheemkhaskheli9.github.io/Articles/articles/video-split-leakage/)
+
 - [Are We Wasting Billions of Parameters Storing Knowledge?](articles/external-knowledge-reasoning/article.md) — Literature review and proposed experiment on factual storage versus reasoning capacity.
 
 - [We Can Map a Brain. Why Can't We Build One?](articles/brain-model-gaps/article.md) — [Runnable example](examples/brain-model-gaps/README.md) · [Medium import page](https://faheemkhaskheli9.github.io/Articles/articles/brain-model-gaps/)

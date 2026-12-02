@@ -488,6 +488,13 @@
       "request": "launch",
       "program": "${workspaceFolder}/examples/video-split-leakage/demo.py",
       "cwd": "${workspaceFolder}/examples/video-split-leakage"
+    },
+    {
+      "name": "Inspect training run with MCP",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/examples/when-to-use-mcp/demo.py",
+      "console": "integratedTerminal"
     }
   ]
 }
